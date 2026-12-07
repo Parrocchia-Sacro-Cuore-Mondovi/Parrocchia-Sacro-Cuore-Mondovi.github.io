@@ -1,18 +1,18 @@
 ﻿---
 titolo: Vendita di torte e dolcetti
-data: 5, 6 e 8 dicembre, durante le celebrazioni, i Giovani e Giovanissimi organizzano una vendita di torte, biscotti e dolciumi per raccogliere dei fondi per sistemare il parco giochi. Se qualcuno volesse contribuire sabato 5 dicembre al pomeriggio potete portare deliziose torte e dolcetti fatti in casa in oratorio (ricordiamo di scrivere gli ingredienti sulla confezione).
+data: L'8 dicembre, durante le celebrazioni, i Giovani e Giovanissimi organizzano una vendita di torte, biscotti e dolciumi per raccogliere dei fondi per sistemare il parco giochi. Se qualcuno volesse contribuire potete portare deliziose torte e dolcetti fatti in casa in chiesa prima delle messe (ricordiamo di scrivere gli ingredienti sulla confezione).
 ---
 ---
 titolo: Prove dei canti per la messa di Natale
 data: Venerdì 11 dicembre alle ore 20:30
 ---
 ---
+titolo: Variazione orario catechismo
+data: Sabato 12 e 19 dicembre il catechismo sarà dalle 17:45 alle 18:20 per consentire le prove generali della recita di Natale
+---
+---
 titolo: Prove dei canti per la messa di Natale
 data: Domenica 20 dicembre alle ore 21:00
----
----
-titolo: Variazione orario catechismo
-data: Sabato 5, 12 e 19 dicembre il catechismo sarà dalle 17:45 alle 18:20 per consentire le prove generali della recita di Natale
 ---
 ---
 titolo: Novena di Natale
