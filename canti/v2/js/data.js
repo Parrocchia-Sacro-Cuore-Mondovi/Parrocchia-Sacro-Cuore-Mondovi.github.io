@@ -300,13 +300,8 @@ const datiParrocchialiSalvati = {
     {
         "titolo": "Frutto della nostra terra",
         "momento": "offertorio",
-        "messe": [
-            "natale"
-        ],
-        "testo_md": "Frutto della nostra terra,\ndel lavoro di ogni uomo,\npane della nostra vita,\ncibo della quotidianità.\nTu che lo prendevi un giorno,\nlo spezzavi per i Tuoi,\noggi vieni in questo pane,\ncibo vero dell'umanità. **Rit.**\n\n> Rit.\n> E sarò pane\n> e sarò vino\n> nella mia vita,\n> nelle Tue mani.\n> Ti accoglierò dentro di me,\n> farò di me un'offerta viva,\n> un sacrificio gradito a Te.\n\nFrutto della nostra terra,\ndel lavoro di ogni uomo,\nvino delle nostre vigne\nsulla mensa dei fratelli Tuoi.\nTu che lo prendevi un giorno,\nlo bevevi con i Tuoi,\noggi vieni in questo vino\ne Ti doni per la vita mia. **Rit.**\n\n>\n> …un sacrificio gradito a Te.",
-        "ordineMesse": {
-            "natale": 5
-        }
+        "messe": [],
+        "testo_md": "Frutto della nostra terra,\ndel lavoro di ogni uomo,\npane della nostra vita,\ncibo della quotidianità.\nTu che lo prendevi un giorno,\nlo spezzavi per i Tuoi,\noggi vieni in questo pane,\ncibo vero dell'umanità. **Rit.**\n\n> Rit.\n> E sarò pane\n> e sarò vino\n> nella mia vita,\n> nelle Tue mani.\n> Ti accoglierò dentro di me,\n> farò di me un'offerta viva,\n> un sacrificio gradito a Te.\n\nFrutto della nostra terra,\ndel lavoro di ogni uomo,\nvino delle nostre vigne\nsulla mensa dei fratelli Tuoi.\nTu che lo prendevi un giorno,\nlo bevevi con i Tuoi,\noggi vieni in questo vino\ne Ti doni per la vita mia. **Rit.**\n\n>\n> …un sacrificio gradito a Te."
     },
     {
         "titolo": "Giovane donna",
@@ -769,7 +764,7 @@ const datiParrocchialiSalvati = {
         "messe": [
             "natale"
         ],
-        "testo_md": "[RE]Tu scendi dalle stelle,\no Re del [LA]Cielo,\ne vieni in una [SOL]grotta\nal [LA]freddo al gelo, [RE]\ne vieni in una [SOL]grotta\nal [LA]freddo al gelo. [RE]\n\nO [LA7]Bambino, [RE]mio Di[LA7]vino,\nio Ti [RE]vedo qui a tremar.\nO Dio Be[LA]ato.\nAh, quanto Ti co[SOL]stò\n[LA]l'avermi ama[RE]to!\nAh, quanto Ti co[SOL]stò\n[LA]l'avermi ama[RE]to!\n\nA Te, che sei del mondo\nil Creatore,\nmancano panni e fuoco\no mio Signore!\nMancano panni e fuoco\no mio Signore!\n\nCaro eletto Pargoletto\nquanto questa povertà\npiù mi innamora!\nGiacché Ti fece amor\npovero ancora!\nGiacché Ti fece amor\npovero ancora!",
+        "testo_md": "[RE]Tu scendi dalle stelle,\no Re del [LA]Cielo,\ne vieni in una grot[SOL]ta\nal [LA]freddo al gelo, [RE]\ne [LA]vieni in una grot[SOL]ta\nal [LA]freddo al gelo. [RE]\n\nO [LA7]Bambino, mio Di[RE]vino,\nio Ti [LA7]vedo qui a tre[RE]mar.\nO Dio Bea[LA7]to.\nAh, quanto Ti costò [SOL]\n[LA7]l'avermi ama[RE]to!\n[LA7]Ah, quanto Ti costò [SOL]\n[LA7]l'avermi ama[RE]to!\n\nA Te, che sei del mondo\nil Creatore,\nmancano panni e fuoco\no mio Signore!\nMancano panni e fuoco\no mio Signore!\n\nCaro eletto Pargoletto\nquanto questa povertà\npiù mi innamora!\nGiacché Ti fece amor\npovero ancora!\nGiacché Ti fece amor\npovero ancora!",
         "ordineMesse": {
             "natale": 11
         }
