@@ -792,7 +792,7 @@ const datiParrocchialiSalvati = {
         "messe": [
             "natale"
         ],
-        "testo_md": "Ve[RE]nite fe[LA]deli, [RE]l'angelo ci in[SOL]vita. [RE]\n[SI-]Veni[MI]te, [LA RE]venite [LA]a Bet[MI7]lemme. [LA]\n\n> Rit.\n> [RE SOL]Nasce per [LA7 RE FA#]noi Cristo [SI-]Salva[MI7 LA]tore.\n> [RE]Venite [LA]adoria[RE]mo,\n> [RE]venite [SOL RE LA]adoriamo,\n> [SOL]venite [MI- LA7 RE]adoriamo il [SOL RE LA7 RE]Signore Gesù.\n\nLa luce del mondo brilla in una grotta:\nla fede ci guida a Betlemme. **Rit.**\n\nLa notte risplende, tutto il mondo attende:\nseguiamo i pastori a Betlemme. **Rit.**\n\nIl Figlio di Dio, Re dell'universo,\nsi è fatto Bambino a Betlemme. **Rit.**\n\n\"Sia gloria nei Cieli, pace sulla terra\"\nun angelo annunzia a Betlemme. **Rit.**",
+        "testo_md": "Ve[RE]nite fe[LA]deli, [RE]l'angelo ci in[SOL RE]vita. [LA]\n[SI-]Veni[MI]te, [LA RE]venite [LA]a Bet[MI7]lemme. [LA]\n\n> Rit.\n> [RE SOL]Nasce per [LA7 RE FA#]noi Cristo [SI-]Salva[MI7 LA]tore.\n> [RE]Venite [LA]adoria[RE]mo,\n> [RE]venite [SOL RE LA]adoriamo,\n> [SOL]venite [MI- LA7 RE]adoriamo il [SOL LA7 RE]Signore Gesù.\n\nLa luce del mondo brilla in una grotta:\nla fede ci guida a Betlemme. **Rit.**\n\nLa notte risplende, tutto il mondo attende:\nseguiamo i pastori a Betlemme. **Rit.**\n\nIl Figlio di Dio, Re dell'universo,\nsi è fatto Bambino a Betlemme. **Rit.**\n\n\"Sia gloria nei Cieli, pace sulla terra\"\nun angelo annunzia a Betlemme. **Rit.**",
         "ordineMesse": {
             "natale": 1
         }

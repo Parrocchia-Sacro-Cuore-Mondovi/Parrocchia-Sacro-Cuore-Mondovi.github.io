@@ -6,14 +6,14 @@ messe:
  - natale - 1
 ---
 
-Ve[RE]nite fe[LA]deli, [RE]l'angelo ci in[SOL]vita. [RE]
+Ve[RE]nite fe[LA]deli, [RE]l'angelo ci in[SOL RE]vita. [LA]
 [SI-]Veni[MI]te, [LA RE]venite [LA]a Bet[MI7]lemme. [LA]
 
 **Rit.
 [RE SOL]Nasce per [LA7 RE FA#]noi Cristo [SI-]Salva[MI7 LA]tore.
 [RE]Venite [LA]adoria[RE]mo,
 [RE]venite [SOL RE LA]adoriamo,
-[SOL]venite [MI- LA7 RE]adoriamo il [SOL RE LA7 RE]Signore Gesù.**
+[SOL]venite [MI- LA7 RE]adoriamo il [SOL LA7 RE]Signore Gesù.**
 
 La luce del mondo brilla in una grotta:
 la fede ci guida a Betlemme. **Rit.**
