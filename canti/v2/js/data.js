@@ -769,7 +769,7 @@ const datiParrocchialiSalvati = {
         "messe": [
             "natale"
         ],
-        "testo_md": "Tu scendi dalle stelle,\no Re del Cielo,\ne vieni in una grotta\nal freddo al gelo,\ne vieni in una grotta\nal freddo al gelo.\n\nO Bambino, mio Divino,\nio Ti vedo qui a tremar.\nO Dio Beato.\nAh, quanto Ti costò\nl'avermi amato!\nAh, quanto Ti costò\nl'avermi amato!\n\nA Te, che sei del mondo\nil Creatore,\nmancano panni e fuoco\no mio Signore!\nMancano panni e fuoco\no mio Signore!\n\nCaro eletto Pargoletto\nquanto questa povertà\npiù mi innamora!\nGiacché Ti fece amor\npovero ancora!\nGiacché Ti fece amor\npovero ancora!",
+        "testo_md": "[RE]Tu scendi dalle stelle,\no Re del [LA]Cielo,\ne vieni in una [SOL]grotta\nal [LA]freddo al gelo, [RE]\ne vieni in una [SOL]grotta\nal [LA]freddo al gelo. [RE]\n\nO [LA7]Bambino, [RE]mio Di[LA7]vino,\nio Ti [RE]vedo qui a tremar.\nO Dio Be[LA]ato.\nAh, quanto Ti co[SOL]stò\n[LA]l'avermi ama[RE]to!\nAh, quanto Ti co[SOL]stò\n[LA]l'avermi ama[RE]to!\n\nA Te, che sei del mondo\nil Creatore,\nmancano panni e fuoco\no mio Signore!\nMancano panni e fuoco\no mio Signore!\n\nCaro eletto Pargoletto\nquanto questa povertà\npiù mi innamora!\nGiacché Ti fece amor\npovero ancora!\nGiacché Ti fece amor\npovero ancora!",
         "ordineMesse": {
             "natale": 11
         }
