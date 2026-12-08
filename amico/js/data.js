@@ -43,5 +43,9 @@ const bollettiniDb = [
     {
         "titolo": "Settembre 2026",
         "file": "2026_09.pdf"
+    },
+    {
+        "titolo": "Dicembre 2026",
+        "file": "2026_12.pdf"
     }
 ];
