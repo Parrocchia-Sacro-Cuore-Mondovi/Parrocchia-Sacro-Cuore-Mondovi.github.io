@@ -1,8 +1,4 @@
 ﻿---
-titolo: Vendita di torte e dolcetti
-data: L'8 dicembre, durante le celebrazioni, i Giovani e Giovanissimi organizzano una vendita di torte, biscotti e dolciumi per raccogliere dei fondi per sistemare il parco giochi. Se qualcuno volesse contribuire potete portare deliziose torte e dolcetti fatti in casa in chiesa prima delle messe (ricordiamo di scrivere gli ingredienti sulla confezione).
----
----
 titolo: Prove dei canti per la messa di Natale
 data: Venerdì 11 dicembre alle ore 20:30
 ---
