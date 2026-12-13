@@ -12,7 +12,8 @@ const fogliettiDb = [
     "2026_11_08.png",
     "2026_11_15.png",
     "2026_11_22.png",
-    "2026_12_06.png"
+    "2026_12_06.png",
+    "2026_12_13.png"
 ];
 
 const bollettiniDb = [
