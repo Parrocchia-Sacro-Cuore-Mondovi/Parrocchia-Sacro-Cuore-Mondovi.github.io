@@ -5,14 +5,14 @@ momento: natale
 messe:
 ---
 
-Si accende una luce all’uomo quaggiù,
-presto verrà tra noi Gesù.
-Vegliate, lo sposo non tarderà;
-se siete pronti, vi aprirà. **Rit.**
+[DO]Si accende una luce all’[SOL]uomo quag[SO]giù,
+presto verrà tra [SOL]noi Ge[SO]sù.
+Vegliate, lo sposo [SOL]non tarde[DO]rà;
+se siete pronti, [SOL]vi apri[DO]rà. **Rit.**
 
-**Rit.
-Lieti cantate: gloria al Signor!
-Nascerà il Redentor!**
+**Rit. (2 volte)
+[SOL]Lieti can[SOL-7]tate: [SOL]gloria al Sign[DO7]or!
+[FA]Nascerà [SOL7]il Redentor![DO]**
 
 (1a Domenica di Avvento: la candela dei profeti)
 Si accende una luce all’uomo quaggiù,
