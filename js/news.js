@@ -1,7 +1,7 @@
 const notizieDb = [
     {
-        "titolo": "Prove dei canti per la messa di Natale",
-        "data": "Venerdì 11 dicembre alle ore 20:30"
+        "titolo": "Novena di Natale",
+        "data": "Alle 20:30 in chiesa. Il 16, il 18 ed il 22 dicembre animata dai ragazzi delle medie; il 17, il 21 ed il 23 dicembre animata dai bambini delle elementari"
     },
     {
         "titolo": "Variazione orario catechismo",
@@ -12,15 +12,11 @@ const notizieDb = [
         "data": "Domenica 20 dicembre alle ore 21:00"
     },
     {
-        "titolo": "Novena di Natale",
-        "data": "Alle 20:30 in chiesa. Il 16, il 18 ed il 22 dicembre animata dai ragazzi delle medie; il 17, il 21 ed il 23 dicembre animata dai bambini delle elementari"
-    },
-    {
         "titolo": "Recita di Natale",
         "data": "Il 23 dicembre alle ore 20:30 in oratorio i bambini dell'oratorio presentano la recita di Natale"
     },
     {
-        "titolo": "Messa di Natale",
+        "titolo": "Celebrazione della Veglia di Natale",
         "data": "Il 24 dicembre alle ore 22"
     },
     {
