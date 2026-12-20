@@ -1,10 +1,6 @@
 ﻿---
 titolo: Novena di Natale
-data: Alle 20:30 in chiesa. Il 16, il 18 ed il 22 dicembre animata dai ragazzi delle medie; il 17, il 21 ed il 23 dicembre animata dai bambini delle elementari
----
----
-titolo: Variazione orario catechismo
-data: Sabato 12 e 19 dicembre il catechismo sarà dalle 17:45 alle 18:20 per consentire le prove generali della recita di Natale
+data: Alle 20:30 in chiesa. Il 22 dicembre animata dai ragazzi delle medie; il 21 ed il 23 dicembre animata dai bambini delle elementari
 ---
 ---
 titolo: Prove dei canti per la messa di Natale
@@ -12,7 +8,7 @@ data: Domenica 20 dicembre alle ore 21:00
 ---
 ---
 titolo: Recita di Natale
-data: Il 23 dicembre alle ore 20:30 in oratorio i bambini dell'oratorio presentano la recita di Natale
+data: Il 23 dicembre alle ore 21:30 in oratorio i bambini dell'oratorio presentano la recita di Natale
 ---
 ---
 titolo: Celebrazione della Veglia di Natale
