@@ -20,13 +20,8 @@ const documentiDb = [
 const eventiDb = [
     {
         "data": "Tutti i sabati",
-        "ore": "14:30-17:45",
-        "titolo": "Prove recita di Natale"
-    },
-    {
-        "data": "23/12",
-        "ore": "dalle 21:30",
-        "titolo": "Recita di Natale"
+        "ore": "14:30-17:00",
+        "titolo": "L'oratorio ritorna da metà gennaio"
     },
     {
         "data": "6/03",
