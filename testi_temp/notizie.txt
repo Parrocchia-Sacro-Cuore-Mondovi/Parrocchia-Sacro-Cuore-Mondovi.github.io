@@ -1,8 +1,4 @@
 ﻿---
-titolo: Celebrazione della Veglia di Natale
-data: Il 24 dicembre alle ore 22
----
----
 titolo: Oratorio
 data: Ritorna da metà gennaio. Ogni sabato dalle 14:30 alle 17:00
 link: /attivita/oratorio/
